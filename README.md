@@ -1,2 +1,2 @@
 # control-task-2-guitars
-ct2 
+https://annspekhova.github.io/control-task-2-guitars/
