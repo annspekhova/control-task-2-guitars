@@ -1,0 +1,100 @@
+[
+  {
+    "id": "1",
+    "title": "Telecaster",
+    "vendor_code": "111",
+    "description": "Fender Telecaster",
+    "price": 35000,
+    "img": "https://n.cdn.cdek.shopping/images/shopping/bOJZiwSlbF0nzf43.webp?v=1"
+  },
+
+  {
+    "id": "2",
+    "title": "Stratocaster",
+    "vendor_code": "222",
+    "description": "Fender Stratocaster",
+    "price": 33000,
+    "img": "https://n.cdn.cdek.shopping/images/shopping/UBVR9WIGJUDtz1px.webp?v=1"
+  },
+
+  {
+    "id": "3",
+    "title": "Les Paul",
+    "vendor_code": "333",
+    "description": "Gibson Les Paul",
+    "price": 45100,
+    "img": "https://n.cdn.cdek.shopping/images/shopping/4faa6fb7f45d4c58a5d7461d6975ba11.jpg?v=1"
+  },
+
+  {
+    "id": "4",
+    "title": "SG",
+    "vendor_code": "444",
+    "description": "Gibson SG",
+    "price": 120000,
+    "img": "https://n.cdn.cdek.shopping/images/shopping/1Wkc1EnUEJkT0UMc.jpg?v=1"
+  },
+
+  {
+    "id": "5",
+    "title": "Yamaha Pacifica",
+    "vendor_code": "555",
+    "description": "Indigo Blue",
+    "price": 24000,
+    "img": "https://n.cdn.cdek.shopping/images/shopping/cc8ef09e-cbfb-4b46-9323-7040d10b56ce.webp?v=1"
+  },
+
+  {
+    "id": "6",
+    "title": "Cort G200",
+    "vendor_code": "666",
+    "description": "Soft Pink",
+    "price": 29999,
+    "img": "https://basket-19.wbbasket.ru/vol3248/part324887/324887028/images/big/1.webp"
+  },
+
+  {
+    "id": "7",
+    "title": "Taylor Acoustic",
+    "vendor_code": "777",
+    "description": "Maple",
+    "price": 150000,
+    "img": "https://i.pinimg.com/736x/71/d0/75/71d07590a0a140555e3068abf2352bed.jpg"
+  },
+
+  {
+    "id": "8",
+    "title": "Ibanez",
+    "vendor_code": "888",
+    "description": "White & Gold",
+    "price": 80400,
+    "img": "https://i.pinimg.com/736x/fd/d3/cf/fdd3cffb635287fcc0378e48d7016b24.jpg"
+  },
+
+  {
+    "id": "9",
+    "title": "Gibson Hollow body",
+    "vendor_code": "999",
+    "description": "Sunburst",
+    "price": 60900,
+    "img": "https://skifmusic.ru/thumbs/0e/3d/x_1_normal_3ddc168f16457ba4e5c4d0ecddeb.webp"
+  },
+
+  {
+    "id": "10",
+    "title": "Cort Classical",
+    "vendor_code": "999e",
+    "description": "Deep Brown",
+    "price": 18000,
+    "img": "https://avatars.mds.yandex.net/i?id=85b4fd54623ae265b3335f218eac9690_l-4253534-images-thumbs&n=13"
+  },
+
+  {
+    "id": "11",
+    "title": "Martin&Co",
+    "vendor_code": "999ec",
+    "description": "Acoustic guitar",
+    "price": 90000,
+    "img": "https://n.cdn.cdek.shopping/images/shopping/93P6520TpstlbjTq.jpg?v=1"
+  }
+]

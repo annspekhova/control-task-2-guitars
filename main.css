@@ -1,0 +1,31 @@
+body {                                   
+    margin: 0;                           
+    font-family: 'Open Sans', sans-serif;
+    background: rgb(247, 244, 242);                 
+    color: #2e1f14;                      
+}       
+
+.logo {
+  max-width: 200px;
+}
+
+footer {
+  border-top: 1px solid #ccc;
+}
+
+a{color: #a67c52;                       
+  text-decoration: none;
+}
+
+.nav-link:hover {           
+  background-color: #6b4226;
+}                           
+
+.nav-link.active {
+  background-color: #a67c52;
+}
+
+.people {
+  height: 200px;
+  object-fit: cover;
+}

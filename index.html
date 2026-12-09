@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Гитары. Главная страница</title>
+    <!-- подключила bootstrap css -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="./main.css">
+</head>
+
+<body>
+<div class="container" id="top_of_page">
+    <header class="card">
+        <div class="card-body">
+            <img class="logo img-fluid" src="./images/hse.png">
+        </div>
+    </header>
+
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">                                                                                                                               
+        <div class="container-fluid">                                                                                                                                                         
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>                                                                          
+          <div class="collapse navbar-collapse" id="navbarText">                             
+            <ul class="navbar-nav mb-2 mb-lg-0">                                     
+              <li class="nav-item">                                                          
+                <a class="nav-link active" aria-current="page" href="./index.html">Главная</a>                          
+              </li>                                                                          
+              <li class="nav-item">                                                          
+                <a class="nav-link" href="./form.html">Форма</a>  
+              </li>                                                                          
+              <li class="nav-item">                                                          
+                <a class="nav-link" href="./shop.html">Магазин</a>                           
+              </li>                                                                          
+              <li class="nav-item">                                                          
+                <a class="nav-link" href="./major.html">Я и моя образовательная программа</a>
+              </li>                                                                          
+            </ul>                                                                            
+          </div>  
+        </div>
+    </nav>   
+    
+    
+
+<main>
+  <h2 class="text-center">Всё о гитарах</h2>
+
+  <!-- Навигация внутри страницы -->
+  <div class="d-flex flex-wrap gap-2 justify-content-center mb-3">
+    <a href="#section_1" class="btn btn-outline-secondary btn-sm">Виды гитар</a>
+    <a href="#section_2" class="btn btn-outline-secondary btn-sm">Части гитары</a>
+    <a href="#section_3" class="btn btn-outline-secondary btn-sm">Настройка гитары</a>
+    <a href="#section_4" class="btn btn-outline-secondary btn-sm">Аккорды для начинающих</a>
+  </div>
+
+  <!-- раздел 1 -->
+  <div class="row align-items-start mb-4" id="section_1">
+    <div class="col-md-6">
+      <img src="./images/guitars.png" class="img-fluid rounded" alt="Виды гитар">
+      <p class="text-muted mt-2">Виды гитар</p>
+    </div>
+    <div class="col-md-6">
+      <h3>Какие гитары бывают?</h3>
+      <ol>
+        <li>Классическая</li>
+        <li>Акустическая</li>
+        <li>Электроакустическая</li>
+        <li>Полуакустическая</li>
+        <li>Электрогитара</li>
+      </ol>
+      <a href="#top_of_page">к началу страницы</a>
+    </div>
+  </div>
+
+  <!-- раздел 2 -->
+  <div class="row align-items-start mb-4" id="section_2">
+    <div class="col-md-6">
+      <img src="./images/parts.jpg" class="img-fluid rounded" alt="Части гитары">
+      <p class="text-muted mt-2">Части гитары</p>
+    </div>
+    <div class="col-md-6">
+      <h3>Как устроена гитара?</h3>
+      <p>Гитара — компактный и универсальный инструмент с широким диапазоном исполнительских возможностей. У гитары 3 основных части:</p>
+      <ol>
+        <li>Голова</li>
+        <li>Гриф:
+          <ul>
+            <li>Лады</li>
+            <li>Верхний порожек</li>
+          </ul>
+        </li>
+        <li>Дека
+          <ul>
+            <li>Нижний порожек</li>
+            <li>Резонаторное отверстие (отсутствует у электрогитар)</li>
+            <li>Ручки тона и громкости (у электрогитар)</li>
+          </ul>
+        </li>
+      </ol>
+      <a href="#top_of_page">к началу страницы</a>
+    </div>
+  </div>
+
+  <!-- раздел 3 -->
+  <div class="row align-items-start mb-4" id="section_3">
+    <div class="col-md-6">
+      <img src="./images/tune.png" class="img-fluid rounded" alt="Тюнер-прищепка">
+      <p class="text-muted mt-2">Так выглядит тюнер-прищепка</p>
+    </div>
+    <div class="col-md-6">
+      <h3>Как настроить гитару</h3>
+      <h4>С помощью тюнера-прищепки</h4>
+      <p>Убедитесь, что тюнер включён и заряжен. Начинайте настройку с 6 струны, не зажимая лады. Сверяйтесь с тем, что показывает тюнер. Стандартная настройка (от 6 до 1): E-A-D-G-B-E</p>
+      <h4>С помощью приложения</h4>
+      <p>Здесь всё даже проще. Не нужно заряжать и подключать специальное устройство. Просто открываете приложение, дёргаете струны и настраиваете гитару.</p>
+      <a href="#top_of_page">к началу страницы</a>
+    </div>
+  </div>
+
+  <!-- раздел 4 -->
+  <div class="row align-items-start mb-4" id="section_4">
+    <div class="col-md-6">
+      <img src="./images/chords.png" class="img-fluid rounded" alt="Простые аккорды">
+      <p class="text-muted mt-2">Простые аккорды</p>
+    </div>
+    <div class="col-md-6">
+      <h3>Аккорды для новичков</h3>
+      <h4>С чего начать?</h4>
+      <p>Попробуйте зажать свой первый аккорд (рекомендую Em). Сыграйте его по-разному: сначала просто ударьте по струнам, затем попробуйте перебор. И так с остальными аккордами.</p>
+      <h4>Далее: много практики!</h4>
+      <p>Выберите 3-4 аккорда, которые Вам больше всего нравятся. Играя боем или перебором, медленно переходите от одного аккорда к другому, постепенно наращивая темп игры.</p>
+      <a href="#top_of_page">к началу страницы</a>
+    </div>
+  </div>
+</main>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              
+
+<footer class="card mt-3">
+  <div class="card-body">Footer</div>
+</footer>
+
+
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>
+	
+</body>
+</html>
