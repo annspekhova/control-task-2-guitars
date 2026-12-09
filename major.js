@@ -18,6 +18,8 @@ fetch("./major.json")
               <h6 class="card-title">${person.name}</h6>
               <p class="card-text">${person.note}</p>
               <a href="mailto:${person.email}">${person.email}</a>
+              ${person.control1 ? `<a href="${person.control1}" target="_blank">Контрольная 1</a>` : ''}
+              ${person.control2 ? `<a href="${person.control2}" target="_blank">Контрольная 2</a>` : ''}
               <a href="${person.siteUrl}" target="_blank"><br>Ссылка на страницу</a>
             </div>
           </div>
